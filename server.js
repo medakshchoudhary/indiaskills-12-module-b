@@ -1,8 +1,8 @@
 import express from "express";
 import dotenv from "dotenv"
 
-import authRouter from "./src/routes/authRouter.js"
 import connectDB from "./src/config/db.js"
+import authRouter from "./src/routes/authRouter.js"
 
 dotenv.config();
 

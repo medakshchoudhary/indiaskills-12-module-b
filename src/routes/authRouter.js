@@ -9,7 +9,7 @@ const router = express.Router();
 
 router.post("/auth/register", registerUser);
 router.post("/auth/login", loginUser);
-router.get("/auth/profile", viewProfile);
+router.get("/auth/view", viewProfile);
 router.post("/auth/logout", logoutUser);
 
 export default router;
